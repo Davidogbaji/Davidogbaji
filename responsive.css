@@ -1,0 +1,384 @@
+/* ==========================
+   GENERAL RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body Styling */
+
+body{
+
+    font-family:Arial, sans-serif;
+
+    line-height:1.6;
+
+    background:#f4f4f4;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+header{
+
+    background:#003366;
+
+    color:white;
+
+    padding:15px;
+
+    /* Mobile First */
+    text-align:center;
+}
+
+/* University Logo */
+
+.logo{
+
+    font-size:1.8rem;
+
+    font-weight:bold;
+
+    margin-bottom:10px;
+}
+
+/* Navigation List */
+
+.nav-links{
+
+    list-style:none;
+}
+
+/* Navigation Links */
+
+.nav-links li{
+
+    margin:10px 0;
+}
+
+/* Link Styling */
+
+.nav-links a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:bold;
+}
+
+/* Hover Effect */
+
+.nav-links a:hover{
+
+    color:gold;
+}
+
+/* ==========================
+   HERO SECTION
+========================== */
+
+.hero{
+
+    /* Full Screen Height */
+    height:100vh;
+
+    background-image:
+    linear-gradient(
+    rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)),
+    url("https://images.unsplash.com/photo-1562774053-701939374585");
+
+    background-size:cover;
+
+    background-position:center;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    color:white;
+
+    padding:20px;
+}
+
+.hero h1{
+
+    font-size:2rem;
+
+    margin-bottom:15px;
+}
+
+.hero p{
+
+    margin-bottom:20px;
+}
+
+/* Hero Button */
+
+.hero button{
+
+    padding:12px 25px;
+
+    border:none;
+
+    background:gold;
+
+    font-size:1rem;
+
+    cursor:pointer;
+
+    transition:0.4s;
+}
+
+/* Hover Effect */
+
+.hero button:hover{
+
+    background:orange;
+
+    transform:scale(1.1);
+}
+
+/* ==========================
+   COURSES SECTION
+========================== */
+
+.courses{
+
+    padding:40px 20px;
+
+    text-align:center;
+}
+
+.courses h2{
+
+    margin-bottom:30px;
+}
+
+/* Course Container */
+
+.course-container{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+}
+
+/* Course Card */
+
+.course-card{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:10px;
+
+    box-shadow:
+    0 2px 5px rgba(0,0,0,0.2);
+
+    transition:0.4s;
+}
+
+/* Hover Animation */
+
+.course-card:hover{
+
+    transform:translateY(-10px);
+}
+
+/* ==========================
+   NEWS SECTION
+========================== */
+
+.news{
+
+    padding:40px 20px;
+
+    background:#e8f0ff;
+}
+
+.news h2{
+
+    text-align:center;
+
+    margin-bottom:25px;
+}
+
+.news-card{
+
+    background:white;
+
+    padding:20px;
+
+    margin-bottom:20px;
+
+    border-radius:10px;
+}
+
+/* ==========================
+   CONTACT SECTION
+========================== */
+
+.contact{
+
+    padding:40px 20px;
+
+    text-align:center;
+}
+
+.contact h2{
+
+    margin-bottom:20px;
+}
+
+/* Form Layout */
+
+form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+}
+
+/* Inputs */
+
+input,
+textarea{
+
+    padding:12px;
+
+    border:1px solid #ccc;
+
+    border-radius:5px;
+}
+
+/* Submit Button */
+
+form button{
+
+    background:#003366;
+
+    color:white;
+
+    padding:12px;
+
+    border:none;
+
+    cursor:pointer;
+
+    transition:0.4s;
+}
+
+form button:hover{
+
+    background:#0055aa;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+
+    background:#003366;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+}
+
+/* ==================================
+   MEDIA QUERY FOR TABLETS
+================================== */
+
+@media(min-width:768px){
+
+    /* Navigation becomes horizontal */
+
+    .nav-links{
+
+        display:flex;
+
+        justify-content:center;
+
+        gap:25px;
+    }
+
+    .nav-links li{
+
+        margin:0;
+    }
+
+    /* Courses become 3 columns */
+
+    .course-container{
+
+        flex-direction:row;
+    }
+
+    .course-card{
+
+        flex:1;
+    }
+
+    .hero h1{
+
+        font-size:3rem;
+    }
+}
+
+/* ==================================
+   MEDIA QUERY FOR LARGE SCREENS
+================================== */
+
+@media(min-width:1024px){
+
+    header{
+
+        display:flex;
+
+        justify-content:space-between;
+
+        align-items:center;
+
+        padding:20px 60px;
+    }
+
+    .logo{
+
+        margin-bottom:0;
+    }
+
+    .hero h1{
+
+        font-size:4rem;
+    }
+
+    .hero p{
+
+        font-size:1.3rem;
+    }
+
+    form{
+
+        width:60%;
+
+        margin:auto;
+    }
+}
